@@ -1,5 +1,5 @@
 const skillGroups = [
-  { label: "Backend", items: ["Python", "Django", "C++"] },
+  { label: "Backend", items: ["Python", "Django", "C++", "SQL/SQLite"] },
   { label: "Systems / Desktop", items: ["C", "GTK", "Linux"] },
   { label: "Web", items: ["HTML", "CSS", "React & Next.js (learning)"] },
   { label: "Tools", items: ["Git", "PythonAnywhere"] },

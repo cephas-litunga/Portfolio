@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
-
 export const metadata: Metadata = {
-  title: "Cephas Litunga — Portfolio",
+  title: "Cephas Litunga Simbaya — Portfolio",
   description:
     "3rd-year Computer Science student — backend & systems. Open to internships.",
+  openGraph: {
+    title: "Cephas Litunga Simbaya — Portfolio",
+    description:
+      "3rd-year Computer Science student — backend & systems. Open to internships.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -18,9 +22,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="dark">
-      <body className={`${inter.variable} ${mono.variable} antialiased`}>
-        {children}
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
   );
-} 
+}

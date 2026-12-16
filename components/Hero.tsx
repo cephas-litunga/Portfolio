@@ -1,16 +1,16 @@
-import Image from "@/app/node_modules/next/image";
+import Image from "next/image";
 
 export default function Hero() {
   return (
     <section className="mx-auto flex max-w-5xl flex-col gap-8 px-6 pt-20 pb-10 md:flex-row md:items-start md:justify-between">
       <div className="max-w-2xl">
         <h1 className="text-4xl font-bold tracking-tight text-zinc-50 sm:text-5xl">
-          Cephas Litunga
+          Cephas Litunga Simbaya
         </h1>
         <p className="mt-3 font-mono text-sm text-emerald-400">
           3rd-year Computer Science student · backend &amp; systems
         </p>
-        <p className="mt-1 text-sm text-zinc-500">
+        <p className="mt-1 text-sm text-zinc-400">
           Zambia · open to internships
         </p>
 
@@ -26,7 +26,7 @@ export default function Hero() {
             href="https://github.com/cephas-litunga"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-300 underline-offset-4 hover:text-emerald-400 hover:underline"
+            className="text-zinc-300 underline underline-offset-4 hover:text-emerald-400"
           >
             GitHub
           </a>
@@ -34,13 +34,13 @@ export default function Hero() {
             href="https://www.linkedin.com/in/cephas-litunga-simbaya/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-300 underline-offset-4 hover:text-emerald-400 hover:underline"
+            className="text-zinc-300 underline underline-offset-4 hover:text-emerald-400"
           >
             LinkedIn
           </a>
           <a
             href="mailto:cslitunga2@gmail.com"
-            className="text-zinc-300 underline-offset-4 hover:text-emerald-400 hover:underline"
+            className="text-zinc-300 underline underline-offset-4 hover:text-emerald-400"
           >
             Email
           </a>

@@ -1,4 +1,4 @@
-import Image from "@/app/node_modules/next/image";
+import Image from "next/image";
 import type { Project } from "@/data/projects";
 
 export default function ProjectCard({ project }: { project: Project }) {
@@ -44,21 +44,30 @@ export default function ProjectCard({ project }: { project: Project }) {
         </div>
 
         {/* Action */}
-        <div className="mt-auto pt-2">
-          {project.liveUrl ? (
+        <div className="mt-auto flex gap-4 pt-2 text-sm font-medium">
+          {project.liveUrl && (
             <a
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-sm font-medium text-emerald-400 hover:text-emerald-300"
+              className="text-emerald-400 hover:text-emerald-300"
             >
-              Visit →
+              Live demo →
             </a>
-          ) : project.comingSoon ? (
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-zinc-600">
-              Coming soon
-            </span>
-          ) : null}
+          )}
+          {project.repoUrl && (
+            <a
+              href={project.repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-zinc-300 hover:text-emerald-400"
+            >
+              Source
+            </a>
+          )}
+          {!project.liveUrl && !project.repoUrl && project.comingSoon && (
+            <span className="text-zinc-400">Coming soon</span>
+          )}
         </div>
       </div>
     </article>

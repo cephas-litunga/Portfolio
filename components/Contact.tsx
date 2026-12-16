@@ -14,7 +14,7 @@ export default function Contact() {
       <div className="mt-6 flex flex-wrap gap-4 text-sm">
         <a
           href="mailto:cslitunga2@gmail.com"
-          className="text-zinc-300 underline-offset-4 hover:text-emerald-400 hover:underline"
+          className="text-zinc-300 underline underline-offset-4 hover:text-emerald-400"
         >
           cslitunga2@gmail.com
         </a>
@@ -22,7 +22,7 @@ export default function Contact() {
           href="https://github.com/cephas-litunga"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-zinc-300 underline-offset-4 hover:text-emerald-400 hover:underline"
+          className="text-zinc-300 underline underline-offset-4 hover:text-emerald-400"
         >
           GitHub
         </a>
@@ -30,7 +30,7 @@ export default function Contact() {
           href="https://www.linkedin.com/in/cephas-litunga-simbaya/"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-zinc-300 underline-offset-4 hover:text-emerald-400 hover:underline"
+          className="text-zinc-300 underline underline-offset-4 hover:text-emerald-400"
         >
           LinkedIn
         </a>
