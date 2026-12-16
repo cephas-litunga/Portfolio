@@ -1,0 +1,66 @@
+import Image from "@/app/node_modules/next/image";
+import type { Project } from "@/data/projects";
+
+export default function ProjectCard({ project }: { project: Project }) {
+  return (
+    <article className="flex flex-col rounded-xl border border-zinc-800 bg-zinc-900/50 overflow-hidden transition-colors hover:border-zinc-700">
+      {/* Poster */}
+      <div className="relative aspect-video bg-zinc-800">
+        {project.poster ? (
+          <Image
+            src={project.poster}
+            alt={`${project.title} screenshot`}
+            fill
+            className="object-cover"
+          />
+        ) : (
+          <div className="flex h-full items-center justify-center px-6 text-center">
+            <span className="text-sm font-mono text-zinc-500">
+              {project.title}
+            </span>
+          </div>
+        )}
+      </div>
+
+      {/* Body */}
+      <div className="flex flex-1 flex-col gap-3 p-5">
+        <h3 className="text-lg font-semibold text-zinc-100">
+          {project.title}
+        </h3>
+        <p className="text-sm leading-relaxed text-zinc-400">
+          {project.description}
+        </p>
+
+        {/* Tags */}
+        <div className="flex flex-wrap gap-2">
+          {project.tags.map((tag) => (
+            <span
+              key={tag}
+              className="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-mono text-zinc-300"
+            >
+              {tag}
+            </span>
+          ))}
+        </div>
+
+        {/* Action */}
+        <div className="mt-auto pt-2">
+          {project.liveUrl ? (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-sm font-medium text-emerald-400 hover:text-emerald-300"
+            >
+              Visit →
+            </a>
+          ) : project.comingSoon ? (
+            <span className="inline-flex items-center gap-1 text-sm font-medium text-zinc-600">
+              Coming soon
+            </span>
+          ) : null}
+        </div>
+      </div>
+    </article>
+  );
+}
